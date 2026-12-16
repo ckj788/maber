@@ -311,8 +311,8 @@ export default function App() {
           <span className="text-neutral-600 mb-1 text-[10px] md:text-right">Copyright</span>
           <span className="text-neutral-500 text-xs md:text-right">© 2026 OMNIORA</span>
           <span className="text-neutral-600 text-[10px] md:text-right">ESTABLISHED 2025</span>
-          <a href="https://www.indieclash.com/" data-indie-clash="b7d6b988e18a1e05484a77dd43ebe5f6" target="_blank" rel="nofollow noopener noreferrer" className="mt-3">
-            <img src="https://www.indieclash.com/featured-on-indie-clash-white.svg" alt="Featured on Indie Clash" width="188" height="56" />
+          <a href="https://www.indieclash.com/" target="_blank" rel="nofollow noopener noreferrer" className="mt-3">
+            <img src="https://www.indieclash.com/featured-on-indie-clash.svg" alt="Featured on Indie Clash" width="188" height="56" />
           </a>
         </div>
       </div>
